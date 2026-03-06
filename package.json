@@ -1,0 +1,10 @@
+{
+  "name": "@artale/pi-json",
+  "version": "1.0.0",
+  "description": "Interactive JSON viewer, query, and formatter for pi.",
+  "keywords": ["pi-package", "pi-extension", "json"],
+  "license": "MIT",
+  "author": "artale",
+  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-json.git" },
+  "extensions": ["extensions/pi-json.ts"]
+}
