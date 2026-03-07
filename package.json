@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-json",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Interactive JSON viewer, query, and formatter for pi.",
   "keywords": [
     "pi-package",
