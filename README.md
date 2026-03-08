@@ -1,9 +1,14 @@
-# pi-json
+# @artale/pi-json
 
-Interactive JSON viewer, query, and formatter for pi.
+JSON viewer, query, and formatter for pi. jq-style path queries.
 
 ## Install
-
 ```bash
-npm i -g @artale/pi-json
+npm install -g @artale/pi-json
 ```
+
+## Tools
+- **json_query** — Parse and query JSON with jq-style paths
+
+## Commands
+- `/json` — JSON utilities

@@ -135,7 +135,7 @@ function summary(data: any): string {
 export default function piJson(pi: ExtensionAPI) {
   pi.registerCommand("json", {
     description: "JSON viewer/query. /json file.json | /json file.json '.path' | /json '{...}' | /json file keys|flatten|summary",
-    execute: async (ctx, args) => {
+    handler: async (args, ctx) => {
       const raw = args.trim();
       if (!raw) { ctx.ui.notify("Usage: /json file.json ['.query'] | /json '{...}' | /json file keys|flatten|summary", "info"); return; }
 
@@ -199,7 +199,7 @@ export default function piJson(pi: ExtensionAPI) {
     },
   });
 
-  pi.registerTool("json_query", {
+  pi.registerTool({ name: "json_query",
     description: "Parse JSON file or string and query with jq-style paths",
     parameters: Type.Object({
       file: Type.Optional(Type.String({ description: "Path to JSON file" })),
